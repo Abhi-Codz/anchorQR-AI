@@ -6,8 +6,8 @@ class QRExtractionAgent:
 
     @staticmethod
     def extract(qr_path):
-
-        decoded = decode(Image.open(qr_path))
+        with Image.open(qr_path) as image:
+            decoded = decode(image)
 
         if not decoded:
             return None

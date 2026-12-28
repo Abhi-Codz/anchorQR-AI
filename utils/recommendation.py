@@ -3,17 +3,16 @@ def generate_recommendation(risk):
     if risk == "HIGH":
 
         return (
-            "Do not trust this webpage. "
-            "Potential malicious behavior detected."
+            "Avoid opening this destination. "
+            "The current checks found multiple risk indicators."
         )
 
     if risk == "MEDIUM":
 
         return (
-            "Proceed carefully. "
-            "Suspicious indicators detected."
+            "Review the flagged indicators before opening this destination."
         )
 
     return (
-        "No significant threats detected."
+        "No configured indicators were found. This does not establish that the destination is safe."
     )

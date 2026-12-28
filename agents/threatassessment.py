@@ -1,9 +1,9 @@
 class ThreatAssessmentAgent:
 
     @staticmethod
-    def calculate_score(results):
+    def calculate_score(results, url_assessment=None):
 
-        score = 0
+        score = (url_assessment or {}).get("score", 0)
 
         score += (
             len(results["prompt_injection"])
